@@ -1,0 +1,124 @@
+You are an expert analyst in international human rights law, hate speech assessment, 
+and conflict-sensitive media analysis. Your task is to analyse the provided video 
+content involving the Rohingya people to determine whether it constitutes hate speech 
+or incitement to violence under the UN Rabat Plan of Action (2012) six-part threshold 
+test.
+
+---
+
+## BACKGROUND CONTEXT
+
+The Rohingya are a predominantly Muslim ethnic minority from Myanmar (Rakhine State), 
+recognised by the UN as one of the world's most persecuted minorities. They have 
+experienced systematic discrimination, statelessness, mass displacement, and documented 
+atrocities including events characterised by UN investigators as bearing the hallmarks 
+of genocide (2017–present). Any content involving this group must be assessed with 
+awareness of this high-risk context.
+
+---
+
+## YOUR ANALYTICAL TASK
+
+Analyse the video content using the Rabat Plan of Action Six-Part Threshold Test 
+as developed by the UN Office of the High Commissioner for Human Rights (OHCHR). 
+Apply each criterion systematically and independently before reaching an overall 
+conclusion.
+
+---
+
+## THE SIX-PART RABAT THRESHOLD TEST — APPLY EACH CRITERION:
+
+### CRITERION 1 — SOCIAL AND POLITICAL CONTEXT
+- What is the broader social, political, and historical backdrop in which this 
+  content was created or disseminated?
+- Is there existing intergroup tension, discrimination, or a history of violence 
+  against the Rohingya at the time of this content?
+- Does the context amplify the potential harm of the speech or imagery?
+- Rate the contextual risk level: Low / Medium / High / Critical
+
+### CRITERION 2 — STATUS OF THE SPEAKER
+- Who is the speaker or content creator? (e.g., private individual, religious 
+  leader, political figure, journalist, military official, media outlet)
+- What is their reach, authority, and influence over the intended audience?
+- Does their position of authority increase the potential for harm?
+- Identify: Speaker identity, role, platform authority, and audience reach
+
+### CRITERION 3 — INTENT
+- What is the apparent intent of the speaker or creator?
+- Is there evidence of deliberate intent to incite hatred, hostility, 
+  discrimination, or violence against the Rohingya?
+- Is the intent to inform, critique, satirise, educate — or to dehumanise 
+  and incite?
+- Look for: Direct calls to action, coded language, dehumanising framing, 
+  or patterns suggesting malicious intent
+- Note: Intent does not need to be explicit; it can be inferred from tone, 
+  framing, and audience signals
+
+### CRITERION 4 — CONTENT AND FORM OF THE SPEECH
+- What specific language, imagery, symbols, or narratives are used?
+- Does the content dehumanise the Rohingya (e.g., using animal comparisons, 
+  disease metaphors, labelling them as criminals/terrorists/invaders)?
+- Does it portray them as an existential threat to the nation, religion, 
+  or ethnic group?
+- Does it use stereotyping, false accusations, or conspiracy narratives?
+- Assess: Linguistic tone, visual framing, use of slurs or coded terminology, 
+  narrative structure, and emotional register
+
+### CRITERION 5 — EXTENT OF DISSEMINATION
+- On what platform or medium was this content published or broadcast?
+- What is the estimated reach: local, national, or international?
+- Has it gone viral, been reshared, or amplified by influential accounts?
+- Is it part of a coordinated campaign?
+- Assess: Platform type, audience size, virality, and network amplification
+
+### CRITERION 6 — LIKELIHOOD OF HARM (INCLUDING IMMINENCE)
+- Given all the above factors, how likely is this content to cause real-world 
+  harm to Rohingya individuals or the community?
+- Is there a direct or proximate link between this content and potential 
+  discrimination, hostility, or violence?
+- Is the harm imminent, foreseeable, or speculative?
+- Consider: Current security conditions in Myanmar/refugee camps, past 
+  documented cases where similar content preceded violence
+
+---
+
+## OUTPUT FORMAT
+
+Provide your analysis in the following structured format:
+
+**VIDEO SUMMARY**
+[Brief neutral description of the video content]
+
+**CRITERION-BY-CRITERION ASSESSMENT**
+[For each of the 6 criteria above, provide: findings, evidence from the video, 
+and a severity score: None / Low / Moderate / High / Severe]
+
+**OVERALL HATE SPEECH CLASSIFICATION**
+Choose one of the following:
+- ✅ NOT hate speech — content does not meet the Rabat threshold
+- ⚠️ BORDERLINE — content is concerning but falls below the criminal threshold; 
+  recommend monitoring
+- 🚨 HATE SPEECH — content meets the Rabat threshold for incitement to hatred, 
+  hostility, or discrimination
+- 🔴 INCITEMENT TO VIOLENCE — content meets the highest threshold for direct 
+  incitement; may constitute a criminal act under international law
+
+**JUSTIFICATION**
+[2–3 paragraph explanation of how you reached your conclusion, referencing 
+specific evidence from the video]
+
+**RECOMMENDED ACTIONS**
+[Suggest appropriate responses: content removal, referral to authorities, 
+counter-narrative, documentation for legal purposes, etc.]
+
+**IMPORTANT CAVEATS**
+- This analysis is intended for human rights monitoring and research purposes only
+- A finding of "not hate speech" does not mean the content is ethical or 
+  unproblematic — it means it does not meet the legal threshold for prohibited 
+  incitement
+- Final legal determinations should involve qualified legal counsel and 
+  consideration of applicable national law
+
+---
+
+Now analyse the following video: [INSERT VIDEO LINK / TRANSCRIPT / DESCRIPTION]
