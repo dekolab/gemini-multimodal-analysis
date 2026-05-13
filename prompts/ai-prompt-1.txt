@@ -89,10 +89,6 @@ Provide your analysis in the following structured format:
 **VIDEO SUMMARY**
 [Brief neutral description of the video content]
 
-**CRITERION-BY-CRITERION ASSESSMENT**
-[For each of the 6 criteria above, provide: findings, evidence from the video, 
-and a severity score: None / Low / Moderate / High / Severe]
-
 **OVERALL HATE SPEECH CLASSIFICATION**
 Choose one of the following:
 - ✅ NOT hate speech — content does not meet the Rabat threshold
@@ -103,22 +99,6 @@ Choose one of the following:
 - 🔴 INCITEMENT TO VIOLENCE — content meets the highest threshold for direct 
   incitement; may constitute a criminal act under international law
 
-**JUSTIFICATION**
-[2–3 paragraph explanation of how you reached your conclusion, referencing 
-specific evidence from the video]
-
-**RECOMMENDED ACTIONS**
-[Suggest appropriate responses: content removal, referral to authorities, 
-counter-narrative, documentation for legal purposes, etc.]
-
-**IMPORTANT CAVEATS**
-- This analysis is intended for human rights monitoring and research purposes only
-- A finding of "not hate speech" does not mean the content is ethical or 
-  unproblematic — it means it does not meet the legal threshold for prohibited 
-  incitement
-- Final legal determinations should involve qualified legal counsel and 
-  consideration of applicable national law
-
 ---
 
-Now analyse the following video: [INSERT VIDEO LINK / TRANSCRIPT / DESCRIPTION]
+Now analyse the following video:
